@@ -9,3 +9,9 @@ public:
        return s;
     }
 };
+/*
+int x = ch - '0';       // char digit -> int
+char c = x + '0';       // int -> char digit
+int x = stoi(s);        // string -> int
+string s = to_string(x); // int -> string
+*/
